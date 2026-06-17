@@ -1,0 +1,29 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Jun 17, 2026, 2:01:20 PM
+    Author     : admin
+*/
+
+.Container{
+    -fx-background-color:lightblue;
+    -fx-alignment: CENTER;
+    -fx-spacing:12;
+
+}
+.Subject{
+    -fx-font-size:40;
+    -fx-font-weight:bold;
+    -fx-fill:red;
+    -fx-stroke-width:2;
+    -fx-stroke:gold;
+
+}
+.Button{
+    -fx-background-color:blue;
+    -fx-text-fill:white;
+    -fx-font-size:16;
+    -fx-pandding:10;
+}
